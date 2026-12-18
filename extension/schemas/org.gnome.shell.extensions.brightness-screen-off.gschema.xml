@@ -1,0 +1,8 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.brightness-screen-off" path="/org/gnome/shell/extensions/brightness-screen-off/">
+    <key name="brightness-screen-off-recover" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;F12']</default>
+      <summary>Restore display power</summary>
+    </key>
+  </schema>
+</schemalist>

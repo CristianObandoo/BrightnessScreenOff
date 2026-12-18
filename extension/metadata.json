@@ -1,0 +1,8 @@
+{
+  "uuid": "brightness-screen-off@cristianobandoo.github.io",
+  "name": "Brightness Screen Off",
+  "description": "Turn off the built-in display with an extra brightness-down press.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.brightness-screen-off",
+  "url": "https://github.com/CristianObandoo/BrightnessScreenOff"
+}
